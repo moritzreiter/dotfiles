@@ -31,11 +31,6 @@ set ideamarks
 
 let mapleader = " "
 
-" Navigation (emulate Mac-like nav on Windows)
-map <A-[> <Action>(PreviousTab)
-map <A-]> <Action>(NextTab)
-map <A-w> <Action>(CloseEditor)
-
 " Execution
 map <A-r>   <Action>(Run)
 map <A-d>   <Action>(Debug)
