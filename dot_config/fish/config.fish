@@ -3,7 +3,7 @@
 # and tmux exists
 # and not already in tmux
 # and not in IntelliJ term
-set --local run_tmux true
+set --local run_tmux false
 if test "$run_tmux" = true
     and status is-interactive
     and command --quiet --search tmux
